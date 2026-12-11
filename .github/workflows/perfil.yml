@@ -1,0 +1,48 @@
+name: Atualizar animações do perfil
+
+# Gera a cobrinha e o gráfico de atividade e guarda os dois na branch "output".
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main, previa-readme]
+    paths: ["scripts/**", ".github/workflows/perfil.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: perfil
+  cancel-in-progress: true
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Gráfico de atividade
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p dist
+          python3 scripts/atividade.py "$GITHUB_REPOSITORY_OWNER" dist/atividade.svg
+
+      - name: Cobrinha
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/cobrinha.svg?color_snake=#9bd7d1&color_dots=#18212e,#3d3566,#6a55ad,#917bd6,#b6a0f7
+
+      - name: Publicar na branch output
+        run: |
+          cd dist
+          git init -q -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add atividade.svg cobrinha.svg
+          git commit -q -m "Atualiza animações do perfil"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" output
