@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="t d">
+<title id="t">Felipe Rodrigues: engenharia de software, IA e web fullstack</title>
+<desc id="d">Ao lado do nome, um editor mostra uma rota com SQL injection. A revisão aponta a falha, o código é corrigido e os testes passam.</desc>
+<style>
+.sans{font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,'Cascadia Code',Consolas,Menlo,monospace;font-size:17px;white-space:pre}
+.k{fill:#b6a0f7}.s{fill:#9bd7d1}.n{fill:#566273}.r{fill:#ff9d94}
+.antes,.alerta{opacity:0}
+.antes{animation:antes 12s infinite}
+.alerta{animation:alerta 12s infinite}
+.depois{animation:depois 12s infinite}
+.leitura{opacity:0;animation:leitura 12s linear infinite}
+@keyframes antes{0%,46%{opacity:1}50%,96%{opacity:0}100%{opacity:1}}
+@keyframes alerta{0%,20%{opacity:0}23%,46%{opacity:1}50%,100%{opacity:0}}
+@keyframes depois{0%,48%{opacity:0}53%,94%{opacity:1}98%,100%{opacity:0}}
+@keyframes leitura{0%,5%{opacity:0;transform:translateY(0)}7%{opacity:1}19%{opacity:1}21%,100%{opacity:0;transform:translateY(172px)}}
+@media (prefers-reduced-motion:reduce){.antes,.alerta,.depois,.leitura{animation:none}}
+</style>
+<rect width="1200" height="360" rx="14" fill="#0b1017"/>
+<g class="sans">
+<text x="56" y="150" font-size="64" font-weight="700" fill="#f0f0e9" letter-spacing="-1.5">Felipe Rodrigues</text>
+<text x="58" y="206" font-size="29" fill="#b6a0f7">Engenharia de software, IA</text>
+<text x="58" y="243" font-size="29" fill="#b6a0f7">e web fullstack</text>
+</g>
+<rect x="612" y="40" width="544" height="280" rx="10" fill="#141c28" stroke="#303b48" stroke-width="2"/>
+<path d="M613 82h542" stroke="#303b48" stroke-width="2"/>
+<text class="mono" x="634" y="67" fill="#a7b1bd">tasks.js</text>
+<g class="alerta"><rect x="613" y="147" width="542" height="58" fill="#ff7b72" fill-opacity=".14"/><rect x="613" y="147" width="4" height="58" fill="#ff7b72"/></g>
+<g class="depois"><rect x="613" y="147" width="542" height="58" fill="#9bd7d1" fill-opacity=".1"/><rect x="613" y="147" width="4" height="58" fill="#9bd7d1"/></g>
+<rect class="leitura" x="613" y="86" width="542" height="3" fill="#b6a0f7"/>
+<g class="mono" fill="#f0f0e9">
+<g class="n"><text x="634" y="110">1</text><text x="634" y="139">2</text><text x="634" y="168">3</text><text x="634" y="197">4</text><text x="634" y="226">5</text><text x="634" y="255">6</text></g>
+<text x="662" y="110">app.<tspan class="k">get</tspan>(<tspan class="s">'/tasks'</tspan>, <tspan class="k">async</tspan> (req, res) =&gt; {</text>
+<text x="681" y="139"><tspan class="k">const</tspan> r = <tspan class="k">await</tspan> db.query(</text>
+<g class="antes"><text x="700" y="168"><tspan class="s">'SELECT * FROM tasks WHERE user_id = '</tspan></text><text x="700" y="197">+ req.query.user)</text></g>
+<g class="depois"><text x="700" y="168"><tspan class="s">'SELECT * FROM tasks WHERE user_id = $1'</tspan>,</text><text x="700" y="197">[req.user.id])</text></g>
+<text x="681" y="226">res.json(r.rows)</text>
+<text x="662" y="255">})</text>
+</g>
+<path d="M613 274h542" stroke="#303b48" stroke-width="2"/>
+<g class="mono">
+<g class="alerta"><text class="r" x="634" y="303">crítico: SQL injection na linha 4</text></g>
+<g class="depois"><text class="s" x="634" y="303">✓ corrigido, testes passando</text></g>
+</g>
+</svg>

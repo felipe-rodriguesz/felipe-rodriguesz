@@ -1,76 +1,56 @@
-# Olá, eu sou o Felipe Rodrigues 👋
+<img src="assets/banner.svg" width="100%" alt="Felipe Rodrigues. Engenharia de software, IA e web fullstack. Ao lado, um editor mostra um código com falha de segurança sendo revisado e corrigido.">
 
-🎓 Estudante de **Engenharia de Computação na UTFPR, câmpus Apucarana**  
-💻 Interesse principal: **engenharia de software e desenvolvimento fullstack**  
-📍 Apucarana, Paraná
+Oi, eu sou o Felipe. Estudo Engenharia de Computação na UTFPR, em Apucarana, e desenvolvo **aplicações web completas**, da interface ao banco de dados, cada vez mais com **inteligência artificial** no meio.
 
-Desenvolvo aplicações que conectam **interface, API, banco de dados e testes**. Minha formação também me levou a projetos de robótica, sistemas e computação científica, que ampliam a forma como abordo problemas de software.
+Código que funciona é só o começo. Gosto de cuidar também do que vem depois: testes, regras de negócio bem separadas e documentação para quem for mexer no projeto em seguida.
 
-## 🌐 Onde me encontrar
+**[Portfólio](https://felipe-rodriguesz.github.io/portfolio/)** · **[LinkedIn](https://www.linkedin.com/in/felipe-dos-santos-rodrigues-bb187b289/)** · **[E-mail](mailto:felipe7rodrigues54@gmail.com)**
 
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-Ver%20projetos-176CA4?style=for-the-badge&logo=githubpages&logoColor=white)](https://felipe-rodriguesz.github.io/portfolio/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/felipe-dos-santos-rodrigues-bb187b289/)
-[![E-mail](https://img.shields.io/badge/E--mail-Contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:felipe7rodrigues54@gmail.com)
+## Engenharia de software
 
-## 🚀 Projetos em destaque
+**[MEIU: resíduos têxteis em Apucarana](https://github.com/felipe-rodriguesz/meiu-sema-apu-main)** é um sistema da UTFPR para a Secretaria de Meio Ambiente (SEMA). Quem gera o resíduo faz o registro e recebe um protocolo com QR. Na entrega, o operador confere o material e registra o peso real, e cada correção fica no histórico.
 
-### [Gerenciador de tarefas · aplicação fullstack](https://github.com/felipe-rodriguesz/CRUD_de_Tarefas_Express)
+Desenvolvi a fase IV sobre o sistema das equipes anteriores, com testes ponta a ponta dos fluxos principais. O piloto real é o próximo passo.
 
-Aplicação web com cadastro e login, tarefas por usuário, busca e interface responsiva. A API usa **Node.js, Express e PostgreSQL**, com **JWT em cookie HttpOnly** e testes de integração em **Jest e Supertest**.
+`NestJS` `React` `TypeScript` `PostgreSQL` `Docker`
 
-### [DevRoast · aplicação fullstack com IA](https://github.com/felipe-rodriguesz/devroast)
+**[InvestPlan](https://github.com/felipe-rodriguesz/Projeto-Engenharia-de-Software)** é um planejador de orçamento feito em grupo, em Python, para praticar padrões de projeto como Facade e Strategy.
 
-Aplicação em **Next.js, React e TypeScript** para analisar trechos de código com IA e consultar um ranking. Usa **tRPC, Drizzle e PostgreSQL**. Desenvolvida durante a **NLW Operator da Rocketseat**.
+## Inteligência artificial
 
-### [SistemaPagamentos · regras de negócio em Java](https://github.com/felipe-rodriguesz/SistemaPagamentos)
+**[DevRoast](https://github.com/felipe-rodriguesz/devroast)** recebe um trecho de código e devolve nota, problemas por gravidade e uma versão corrigida. No modo Roast, a IA faz isso com sarcasmo, e os piores códigos vão para o ranking. A resposta do modelo é validada antes de ir para o banco. O projeto nasceu na NLW da Rocketseat.
 
-Aplicação desktop acadêmica em **Java e Swing** para gerenciar aluguéis, reservas e pagamentos simulados. Inclui testes de regras de negócio com **JUnit**.
+`Next.js` `TypeScript` `tRPC` `Vercel AI SDK` `Groq` `PostgreSQL`
 
-### [Compilador GYH com ANTLR · fundamentos de software](https://github.com/felipe-rodriguesz/CompiladorGYH-ANTLR)
+<a href="https://github.com/felipe-rodriguesz/devroast"><img src="https://raw.githubusercontent.com/felipe-rodriguesz/devroast/HEAD/docs/screenshots/leaderboard.png" width="100%" alt="Ranking do DevRoast com os códigos de menor nota"></a>
 
-Compilador acadêmico em **Java e ANTLR** que reconhece um subconjunto da linguagem GYH, realiza verificações semânticas básicas e gera código-fonte C.
+**[LeopaNet](https://github.com/felipe-rodriguesz/LeopaNet)** reúne meus estudos de visão computacional na NLW Operator: uma LeNet-5 em PyTorch para ler dígitos e um reconhecedor de gestos pela webcam, da coleta dos dados à aplicação web.
 
-## 🧩 O que desenvolvo
+`Python` `PyTorch` `scikit-learn` `MediaPipe` `OpenCV`
 
-- **Aplicações web e APIs:** interfaces, rotas, autenticação e persistência de dados.
-- **Qualidade de software:** testes de integração e de regras de negócio nos projetos em Node.js e Java.
-- **Sistemas e engenharia:** programação para robótica, comunicação entre Arduinos e simulações numéricas.
+## Web fullstack
 
-## 🛠️ Tecnologias presentes nos meus projetos
+**[Gerenciador de tarefas](https://github.com/felipe-rodriguesz/CRUD_de_Tarefas_Express)** tem contas de usuário, busca, tema claro e escuro e API documentada com Swagger. A sessão usa JWT em cookie HttpOnly, e a API tem testes de integração.
 
-### Frontend
+`Node.js` `Express` `PostgreSQL` `Jest` `Supertest`
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-111111?style=for-the-badge&logo=nextdotjs&logoColor=white)
+**[Tasks API](https://github.com/felipe-rodriguesz/nodejs-tasks-api)** é uma API REST escrita só com módulos nativos do Node.js, sem framework nem dependências externas.
 
-### Backend e dados
+## RoboAP
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-303030?style=for-the-badge&logo=express&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+Faço parte da **RoboAP**, a equipe de competição de robótica da UTFPR Apucarana, onde trabalho no software de robôs autônomos.
 
-### Testes e ferramentas
+<details>
+<summary>Outros projetos da graduação</summary>
+<br>
 
-![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
-![JUnit](https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+- [Compilador GYH](https://github.com/felipe-rodriguesz/CompiladorGYH-ANTLR): traduz uma linguagem própria da disciplina para C, com Java e ANTLR. Feito em dupla.
+- [Simulador MIPS](https://github.com/felipe-rodriguesz/Simulador-Mips): mostra registradores e memória a cada instrução, em Python.
+- [Comunicação óptica](https://github.com/felipe-rodriguesz/Projeto-ComunicacaoDeDados): dois Arduinos trocando dados por luz, com CRC-8. Feito em grupo.
+- [Simulação térmica 2D](https://github.com/felipe-rodriguesz/microprocessador_2D): transferência de calor em um chip, em Fortran.
 
-## ⚙️ Além das aplicações web
-
-Participo da equipe de competição robótica da UTFPR, com atuação no desenvolvimento de software para robôs autônomos. Outros projetos mostram meu interesse por sistemas e pesquisa:
-
-- [Comunicação óptica entre Arduinos](https://github.com/felipe-rodriguesz/Projeto-ComunicacaoDeDados) — transmissão por LED e LDR com codificação digital, redundância e CRC-8; enlace validado em bancada.
-- [Simulação térmica 2D](https://github.com/felipe-rodriguesz/microprocessador_2D) — modelos numéricos em Fortran para transferência de calor, com visualização dos resultados no MATLAB.
-- [LeopaNet](https://github.com/felipe-rodriguesz/LeopaNet) — experimentos de visão computacional com Python, PyTorch e MediaPipe, desenvolvidos durante a trilha Python da NLW Operator.
+</details>
 
 ---
 
-📫 **Contato:** [LinkedIn](https://www.linkedin.com/in/felipe-dos-santos-rodrigues-bb187b289/) · [E-mail](mailto:felipe7rodrigues54@gmail.com)
+Quer conversar sobre um projeto ou uma oportunidade? [Me escreve](mailto:felipe7rodrigues54@gmail.com).
