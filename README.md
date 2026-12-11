@@ -2,15 +2,19 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=900&color=B6A0F7&center=true&vCenter=true&width=700&height=45&lines=Engenharia%20de%20Software;Intelig%C3%AAncia%20Artificial;Desenvolvimento%20Web%20Fullstack;Software%20para%20rob%C3%B4s%20na%20RoboAP%20%F0%9F%A4%96" alt="Engenharia de Software, Inteligência Artificial, Desenvolvimento Web Fullstack, Software para robôs na RoboAP 🤖">
+<p><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=900&color=B6A0F7&center=true&vCenter=true&width=700&height=45&lines=Engenharia%20de%20Software;Intelig%C3%AAncia%20Artificial;Desenvolvimento%20Web%20Fullstack;Software%20para%20rob%C3%B4s%20na%20RoboAP%20%F0%9F%A4%96" alt="Engenharia de Software, Inteligência Artificial, Desenvolvimento Web Fullstack, Software para robôs na RoboAP 🤖"></p>
 
+<p>
 <img src="https://img.shields.io/badge/%F0%9F%93%8D%20Apucarana%2C%20PR-141c28?style=for-the-badge" alt="📍 Apucarana, PR">
 <img src="https://img.shields.io/badge/%F0%9F%8E%93%20Eng.%20de%20Computa%C3%A7%C3%A3o%2C%20UTFPR-141c28?style=for-the-badge" alt="🎓 Eng. de Computação, UTFPR">
 <img src="https://img.shields.io/badge/%F0%9F%A4%96%20RoboAP-141c28?style=for-the-badge" alt="🤖 RoboAP">
+</p>
 
+<p>
 <a href="https://felipe-rodriguesz.github.io/portfolio/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-6f5bb5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio"></a>
 <a href="https://www.linkedin.com/in/felipe-dos-santos-rodrigues-bb187b289/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
 <a href="mailto:felipe7rodrigues54@gmail.com"><img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
+</p>
 
 </div>
 
