@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" width="100%" alt="Felipe Rodrigues. Engenharia de software, IA e web fullstack. Ao lado, um editor mostra um código com falha de segurança sendo revisado e corrigido.">
+<img src="assets/banner-fr.svg" width="100%" alt="Logo FR e o nome Felipe Rodrigues. Engenharia de software, IA e web fullstack. Ao lado, um editor mostra um código com falha de segurança sendo revisado e corrigido.">
 
 <div align="center">
 
