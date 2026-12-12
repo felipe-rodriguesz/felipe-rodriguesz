@@ -20,16 +20,12 @@
 
 ## 👨🏽‍💻 Sobre mim
 
-<img align="right" width="230" src="https://raw.githubusercontent.com/felipe-rodriguesz/portfolio/HEAD/assets/felipe-logo.png" alt="Logo FR">
-
 Oi, eu sou o **Felipe**! Estudo **Engenharia de Computação na UTFPR**, em Apucarana, e desenvolvo aplicações web completas, cada vez mais com inteligência artificial no meio.
 
 - 🧱 **Engenharia de software:** testes, regras de negócio bem separadas e documentação para quem vier depois
 - 🧠 **Inteligência artificial:** LLMs dentro de produtos web e visão computacional
 - 🌐 **Web fullstack:** da interface à API e ao banco de dados
 - 🤖 **RoboAP:** software de robôs autônomos na equipe de competição da UTFPR
-
-<br clear="right">
 
 ## 🚀 Projetos em destaque
 
@@ -109,18 +105,7 @@ Oi, eu sou o **Felipe**! Estudo **Engenharia de Computação na UTFPR**, em Apuc
 
 ## 🕰️ Linha do tempo
 
-```mermaid
-%%{init: {'theme': 'base', 'themeVariables': {
-  'cScale0': '#3d3566', 'cScale1': '#6f5bb5', 'cScale2': '#b6a0f7', 'cScale3': '#9bd7d1',
-  'cScaleLabel0': '#ffffff', 'cScaleLabel1': '#ffffff', 'cScaleLabel2': '#0b1017', 'cScaleLabel3': '#0b1017',
-  'lineColor': '#b6a0f7', 'primaryTextColor': '#8b7bd0'
-}}}%%
-timeline
-    2023 : 🎓 Engenharia de Computação na UTFPR
-    2025 : ☕ SistemaPagamentos em Java : 🖥️ Simulador MIPS
-    1º sem. 2026 : 🔥 DevRoast : 🖐️ LeopaNet : ⚙️ Compiladores GYH : 💰 InvestPlan
-    2º sem. 2026 : ✅ Gerenciador de tarefas : 🌐 Portfólio : ♻️ MEIU, fase IV
-```
+<img src="assets/linha-do-tempo.svg" width="100%" alt="Linha do tempo. 2023: Engenharia de Computação na UTFPR. 2025: SistemaPagamentos e Simulador MIPS. Primeiro semestre de 2026: DevRoast, LeopaNet, Compiladores GYH e InvestPlan. Segundo semestre de 2026: Gerenciador de tarefas, Portfólio e MEIU, fase IV.">
 
 ## 🤝 Vamos conversar?
 
